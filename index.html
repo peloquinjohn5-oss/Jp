@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHome Picks | Expert Tech Reviews</title>
+
+    <!-- Head extras: SEO, social, favicon, canonical -->
+    <link rel="icon" href="/favicon.ico">
+    <link rel="canonical" href="https://smarthome.example.com/">
+
+    <meta name="description" content="SmartHome Picks — Honest, data-driven reviews of smart home automation gear: locks, bulbs, thermostats and more.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SmartHome Picks | Expert Tech Reviews">
+    <meta property="og:description" content="Honest, data-driven reviews of the latest smart home automation gear.">
+    <meta property="og:url" content="https://smarthome.example.com/">
+    <meta property="og:image" content="https://smarthome.example.com/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SmartHome Picks | Expert Tech Reviews">
+    <meta name="twitter:description" content="Honest, data-driven reviews of the latest smart home automation gear.">
+    <meta name="twitter:image" content="https://smarthome.example.com/og-image.jpg">
+
+    <!-- Preconnect to common providers (optional) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Link to external stylesheet (recommended) -->
+    <link rel="stylesheet" href="/assets/css/styles.css">
+
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --dark: #202124;
+            --light: #f8f9fa;
+            --text: #3c4043;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--light); color: var(--text); line-height: 1.6; }
+        header { background: white; border-bottom: 1px solid #e0e0e0; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+        .hero { background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%); color: white; padding: 4rem 5%; text-align: center; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+        .ad-placeholder { background: #ebebeb; border: 2px dashed #bbb; text-align: center; padding: 1rem; margin: 1.5rem 0; color: #666; font-size: 0.9rem; border-radius: 4px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px solid #e0e0e0; transition: transform 0.2s; }
+        .card:hover { transform: translateY(-5px); }
+        .card-content { padding: 1.5rem; }
+        .tag { background: #e8f0fe; color: var(--primary); padding: 0.2rem 0.6rem; font-size: 0.8rem; font-weight: bold; border-radius: 4px; display: inline-block; margin-bottom: 0.5rem; }
+        .card h3 { margin-bottom: 0.5rem; color: var(--dark); }
+        .rating { color: #f4b400; font-weight: bold; margin-bottom: 1rem; }
+        .btn { display: inline-block; background: var(--primary); color: white; padding: 0.6rem 1.2rem; text-decoration: none; border-radius: 4px; font-weight: bold; text-align: center; width: 100%; transition: background 0.2s; }
+        .btn:hover { background: #1557b0; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: 4rem; font-size: 0.9rem; }
+    </style>
+
+    <!-- JSON-LD structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "url": "https://smarthome.example.com/",
+          "name": "SmartHome Picks",
+          "description": "Honest, data-driven reviews of the latest smart home automation gear."
+        },
+        {
+          "@type": "Product",
+          "name": "SecureLock Pro Smart Deadbolt",
+          "image": "https://smarthome.example.com/images/securelock-pro.jpg",
+          "description": "Biometric fingerprint scanning, HomeKit integration, weatherproof chassis.",
+          "brand": { "@type": "Brand", "name": "SecureLock" },
+          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "432" }
+        },
+        {
+          "@type": "Product",
+          "name": "Lumina Glow RGB Smart Bulbs",
+          "image": "https://smarthome.example.com/images/lumina-glow.jpg",
+          "description": "Energy-efficient LED bulbs with millions of colors and voice control.",
+          "brand": { "@type": "Brand", "name": "Lumina" },
+          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "298" }
+        },
+        {
+          "@type": "Product",
+          "name": "EcoTemp Smart Learning Thermostat",
+          "image": "https://smarthome.example.com/images/ecotemp.jpg",
+          "description": "Learns habits to optimize temperatures and save on heating/cooling costs.",
+          "brand": { "@type": "Brand", "name": "EcoTemp" },
+          "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "521" }
+        }
+      ]
+    }
+    </script>
+
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌐 SmartHome Picks</div>
+    </header>
+
+    <section class="hero">
+        <h1>Upgrade Your Living Space</h1>
+        <p>Honest, data-driven reviews of the latest smart home automation gear.</p>
+    </section>
+
+    <div class="container">
+        <!-- Display Ad Space -->
+        <div class="ad-placeholder">［ Display Ad Placeholder — Connect Google AdSense Here ］</div>
+
+        <h2>Latest Expert Reviews</h2>
+        
+        <div class="grid">
+            <!-- Product 1 -->
+            <div class="card">
+                <div class="card-content">
+                    <span class="tag">SECURITY</span>
+                    <h3>SecureLock Pro Smart Deadbolt</h3>
+                    <p class="rating">★ 4.8 / 5 Rating</p>
+                    <p>An incredibly reliable smart lock featuring biometric fingerprint scanning, seamless Apple HomeKit integration, and a sleek weatherproof chassis.</p>
+                    <br>
+                    <a href="#" class="btn" rel="noopener noreferrer">Check Price on Amazon →</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="card">
+                <div class="card-content">
+                    <span class="tag">LIGHTING</span>
+                    <h3>Lumina Glow RGB Smart Bulbs</h3>
+                    <p class="rating">★ 4.6 / 5 Rating</p>
+                    <p>Energy-efficient LED bulbs offering millions of vibrant colors, smooth schedules, and flawless voice control compatibility via Alexa and Google.</p>
+                    <br>
+                    <a href="#" class="btn" rel="noopener noreferrer">Check Price on Amazon →</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="card">
+                <div class="card-content">
+                    <span class="tag">CLIMATE</span>
+                    <h3>EcoTemp Smart Learning Thermostat</h3>
+                    <p class="rating">★ 4.9 / 5 Rating</p>
+                    <p>Save up to 23% on annual heating and cooling costs. This premium smart thermostat studies your habits and automatically optimizes temperatures.</p>
+                    <br>
+                    <a href="#" class="btn" rel="noopener noreferrer">Check Price on Amazon →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Ad Space -->
+        <div class="ad-placeholder">［ Display Ad Placeholder — Connect Google AdSense Here ］</div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SmartHome Picks. As an Amazon Associate, this site earns from qualifying purchases.</p>
+    </footer>
+
+</body>
+</html>
